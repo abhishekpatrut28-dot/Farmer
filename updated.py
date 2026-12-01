@@ -7,3 +7,4 @@ total = quantity * price
 print("\nName :",name)
 print("]Total payment:",total)
 print("total")
+print("total")
